@@ -1,9 +1,12 @@
 Welcome to the fedora-utils wiki!
 
 
-Release cadence: every 6 months
-
 The Linux distribution used by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds)
+
+
+# Life cycle
+- Release cadence: every 6 months
+- Each release has 13+ months support
 
 
 # History
